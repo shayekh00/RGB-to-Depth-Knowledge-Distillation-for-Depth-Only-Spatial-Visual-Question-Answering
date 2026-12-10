@@ -164,6 +164,12 @@ The scorer canonicalises gold and predicted answers identically, reports
 per-type and macro accuracy, and prints the three shortcut baselines next to
 your model.
 
+## License
+
+The code is released under the [MIT License](LICENSE). The benchmark in
+`release/VQA-SUNRGBD-v2/` is released under CC BY-SA 4.0, inherited from
+SUN RGB-D (see [`release/VQA-SUNRGBD-v2/LICENSE`](release/VQA-SUNRGBD-v2/LICENSE)).
+
 ## Citation
 
 ```bibtex
