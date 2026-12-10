@@ -1,0 +1,97 @@
+{
+  "dataset": "arkitscenes",
+  "per_split": {
+    "train": {
+      "total_items": 1540,
+      "per_type_counts": {
+        "existence": 330,
+        "identify_superlative": 330,
+        "relative_depth": 330,
+        "nearest_object": 220,
+        "left_right": 330
+      }
+    },
+    "val": {
+      "total_items": 92,
+      "per_type_counts": {
+        "existence": 20,
+        "identify_superlative": 20,
+        "relative_depth": 20,
+        "nearest_object": 20,
+        "left_right": 12
+      }
+    },
+    "test": {
+      "total_items": 46,
+      "per_type_counts": {
+        "existence": 10,
+        "identify_superlative": 10,
+        "relative_depth": 10,
+        "nearest_object": 10,
+        "left_right": 6
+      }
+    }
+  },
+  "sanity_check_failures": [],
+  "sanity_check_warnings": [
+    "val: type-balance spread 8.7% exceeds the \u00b12% target ({'existence': 0.21739130434782608, 'identify_superlative': 0.21739130434782608, 'relative_depth': 0.21739130434782608, 'nearest_object': 0.21739130434782608, 'left_right': 0.13043478260869565})",
+    "val/identify_superlative: majority answer share 15.0% exceeds target 8.0%",
+    "val/nearest_object: majority answer share 15.0% exceeds target 8.0%",
+    "test: type-balance spread 8.7% exceeds the \u00b12% target ({'existence': 0.21739130434782608, 'identify_superlative': 0.21739130434782608, 'relative_depth': 0.21739130434782608, 'nearest_object': 0.21739130434782608, 'left_right': 0.13043478260869565})",
+    "test/identify_superlative: majority answer share 20.0% exceeds target 8.0%",
+    "test/nearest_object: majority answer share 20.0% exceeds target 8.0%",
+    "val/existence: question-only accuracy 70.0% exceeds majority 50.0% by 20.0% (limit 5.0%)"
+  ],
+  "question_only_baselines": {
+    "existence": {
+      "question_type": "existence",
+      "accuracy": 0.7,
+      "majority_baseline": 0.5,
+      "excess_over_majority": 0.19999999999999996,
+      "threshold": 0.05,
+      "passes": false,
+      "train_items": 330,
+      "evaluation_items": 20
+    },
+    "identify_superlative": {
+      "question_type": "identify_superlative",
+      "accuracy": 0.15,
+      "majority_baseline": 0.15,
+      "excess_over_majority": 0.0,
+      "threshold": 0.05,
+      "passes": true,
+      "train_items": 330,
+      "evaluation_items": 20
+    },
+    "relative_depth": {
+      "question_type": "relative_depth",
+      "accuracy": 0.6,
+      "majority_baseline": 0.6,
+      "excess_over_majority": 0.0,
+      "threshold": 0.05,
+      "passes": true,
+      "train_items": 330,
+      "evaluation_items": 20
+    },
+    "nearest_object": {
+      "question_type": "nearest_object",
+      "accuracy": 0.15,
+      "majority_baseline": 0.15,
+      "excess_over_majority": 0.0,
+      "threshold": 0.05,
+      "passes": true,
+      "train_items": 220,
+      "evaluation_items": 20
+    },
+    "left_right": {
+      "question_type": "left_right",
+      "accuracy": 0.5,
+      "majority_baseline": 0.5,
+      "excess_over_majority": 0.0,
+      "threshold": 0.05,
+      "passes": true,
+      "train_items": 330,
+      "evaluation_items": 12
+    }
+  }
+}

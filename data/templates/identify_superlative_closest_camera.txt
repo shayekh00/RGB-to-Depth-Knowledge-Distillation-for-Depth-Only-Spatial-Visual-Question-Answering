@@ -1,0 +1,6 @@
+Not counting the walls, floor, or ceiling, which object is closest to the camera?
+Excluding the walls, floor, and ceiling, what is the nearest object to the camera?
+Among the furniture and items in the room, not the walls, floor, or ceiling, which is closest to where the picture was taken from?
+Ignoring the walls, floor, and ceiling, what object is nearest the viewer?
+Not counting the room's walls, floor, or ceiling, which object is closest to us in this image?
+Excluding the walls, floor, and ceiling, what is the closest visible object to the camera?

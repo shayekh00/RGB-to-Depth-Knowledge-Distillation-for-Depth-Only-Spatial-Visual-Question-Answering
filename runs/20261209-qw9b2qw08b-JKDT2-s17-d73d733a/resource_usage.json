@@ -1,0 +1,447 @@
+{
+  "resources": {
+    "recipe": "JKD",
+    "model": "Qwen/Qwen3.5-0.8B",
+    "teacher": "Qwen/Qwen3.5-9B",
+    "modality": "depth",
+    "seed": 17,
+    "epochs": 10,
+    "examples_seen": 152780,
+    "examples_skipped": 0,
+    "optimizer_steps": 9550,
+    "learning_rate": 2e-05,
+    "accumulation": 4,
+    "batch_size": 4,
+    "effective_batch": 16,
+    "gradient_checkpointing": false,
+    "lora_rank": 16,
+    "elapsed_minutes": 282.8,
+    "examples_per_second": 9.004,
+    "peak_vram_gb": 17.97,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "pilot": false,
+    "cache_digest": "0462bee1d6f00444",
+    "distillation_mode": "xtoken",
+    "projected_minutes_full_train_epoch": 28.3,
+    "max_epochs": 10,
+    "patience": 2,
+    "epochs_run": 10,
+    "best_epoch": 8,
+    "best_val_macro": 0.5548424167847203,
+    "best_reading_epoch": null,
+    "stopped_on": "max_epochs",
+    "stage": "joint",
+    "parent_checkpoint": null
+  },
+  "recipe_config": {
+    "recipe": "JKD",
+    "stage": "joint",
+    "seed": 17,
+    "use_ce": true,
+    "kd_objective": "xtoken",
+    "feature_objective": "none",
+    "use_loca": false,
+    "lambda_ce": 1.0,
+    "lambda_kd": 1.0,
+    "lambda_feature": 1.0,
+    "kd_temperature": 2.0,
+    "contrastive_temperature": 0.07,
+    "loca_alpha": 0.8,
+    "top_k": 4096,
+    "xtoken_mapping_hash": null,
+    "trainable_modules": [
+      "language_attention",
+      "vision_attention"
+    ],
+    "lora_rank": 16,
+    "pilot": false,
+    "parent_checkpoint": null,
+    "notes": ""
+  },
+  "history": [
+    {
+      "step": 250,
+      "examples": 4000,
+      "ce": 1.0302352488338948,
+      "kd": 2.4207966118082402,
+      "total": 3.451031857430935,
+      "examples_per_second": 10.254993320996677,
+      "peak_vram_gb": 17.390726656
+    },
+    {
+      "step": 500,
+      "examples": 8000,
+      "ce": 0.9106587935090065,
+      "kd": 1.896740562811494,
+      "total": 2.80739935618639,
+      "examples_per_second": 10.264657704477548,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 750,
+      "examples": 12000,
+      "ce": 0.8537091350257396,
+      "kd": 1.675989336527884,
+      "total": 2.529698474496603,
+      "examples_per_second": 10.259434554664416,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 1000,
+      "examples": 16002,
+      "ce": 0.8499444114429491,
+      "kd": 1.656293370603741,
+      "total": 2.5062377818457255,
+      "examples_per_second": 9.068731137238252,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 1250,
+      "examples": 20002,
+      "ce": 0.8486896671056747,
+      "kd": 1.579898697271943,
+      "total": 2.428588364928961,
+      "examples_per_second": 9.282389723522167,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 1500,
+      "examples": 24002,
+      "ce": 0.8155922280102968,
+      "kd": 1.4982452389150858,
+      "total": 2.3138374707400797,
+      "examples_per_second": 9.43263176050882,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 1750,
+      "examples": 28002,
+      "ce": 0.8047012793719769,
+      "kd": 1.4543305556960404,
+      "total": 2.259031835138798,
+      "examples_per_second": 9.53621727981237,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 2000,
+      "examples": 32004,
+      "ce": 0.7992562586730058,
+      "kd": 1.4050611680695466,
+      "total": 2.2043174274496504,
+      "examples_per_second": 9.063339406735905,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 2250,
+      "examples": 36004,
+      "ce": 0.8060101619958877,
+      "kd": 1.408025513380766,
+      "total": 2.2140356725156307,
+      "examples_per_second": 9.180362433304744,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 2500,
+      "examples": 40004,
+      "ce": 0.7728161040619016,
+      "kd": 1.3227550909668206,
+      "total": 2.095571197092533,
+      "examples_per_second": 9.275241143001733,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 2750,
+      "examples": 44004,
+      "ce": 0.7755920472182334,
+      "kd": 1.3015432178676127,
+      "total": 2.0771352658718825,
+      "examples_per_second": 9.35385361404968,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 3000,
+      "examples": 48006,
+      "ce": 0.7788511155904471,
+      "kd": 1.2864200887488915,
+      "total": 2.0652712070560835,
+      "examples_per_second": 9.059336750968994,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 3250,
+      "examples": 52006,
+      "ce": 0.7710429457053543,
+      "kd": 1.2800834685564042,
+      "total": 2.0511264141499996,
+      "examples_per_second": 9.140708277689066,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 3500,
+      "examples": 56006,
+      "ce": 0.744814954482019,
+      "kd": 1.1905409342870117,
+      "total": 1.93535589158535,
+      "examples_per_second": 9.2122014241394,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 3750,
+      "examples": 60006,
+      "ce": 0.7583119261711836,
+      "kd": 1.2153981716390698,
+      "total": 1.9737100960463285,
+      "examples_per_second": 9.274519093508172,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 4001,
+      "examples": 64008,
+      "ce": 0.7497473807184847,
+      "kd": 1.1833252436541892,
+      "total": 1.9330726269926581,
+      "examples_per_second": 9.0590446566838,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 4251,
+      "examples": 68008,
+      "ce": 0.752776381380856,
+      "kd": 1.202608182542026,
+      "total": 1.9553845675587653,
+      "examples_per_second": 9.120822247626876,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 4501,
+      "examples": 72008,
+      "ce": 0.7144637842848897,
+      "kd": 1.108573091290891,
+      "total": 1.8230368737876415,
+      "examples_per_second": 9.17706283556095,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 4751,
+      "examples": 76008,
+      "ce": 0.7502950109504163,
+      "kd": 1.1570695538893343,
+      "total": 1.9073645661175251,
+      "examples_per_second": 9.227347741247529,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 5001,
+      "examples": 80010,
+      "ce": 0.7322934104109203,
+      "kd": 1.0960171880957845,
+      "total": 1.8283105981754852,
+      "examples_per_second": 9.059088888980478,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 5251,
+      "examples": 84010,
+      "ce": 0.7358217053115368,
+      "kd": 1.1226757426559926,
+      "total": 1.8584974518567323,
+      "examples_per_second": 9.108663249432613,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 5501,
+      "examples": 88010,
+      "ce": 0.6931383509859442,
+      "kd": 1.0517523426525295,
+      "total": 1.744890693411231,
+      "examples_per_second": 9.153894673522556,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 5751,
+      "examples": 92012,
+      "ce": 0.7182386967164653,
+      "kd": 1.0603094467377805,
+      "total": 1.7785481439603792,
+      "examples_per_second": 9.010933818670233,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 6001,
+      "examples": 96012,
+      "ce": 0.7209215187579393,
+      "kd": 1.043067521672696,
+      "total": 1.7639890390485524,
+      "examples_per_second": 9.056121301646463,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 6251,
+      "examples": 100012,
+      "ce": 0.7123365532979369,
+      "kd": 1.0549701173454522,
+      "total": 1.767306671023369,
+      "examples_per_second": 9.09854846720925,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 6501,
+      "examples": 104012,
+      "ce": 0.6824418890550733,
+      "kd": 0.9793257216140628,
+      "total": 1.6617676079422234,
+      "examples_per_second": 9.137134176582796,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 6751,
+      "examples": 108014,
+      "ce": 0.6970391029810215,
+      "kd": 1.0030608316892748,
+      "total": 1.7000999359430728,
+      "examples_per_second": 9.015990590793036,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 7001,
+      "examples": 112014,
+      "ce": 0.7076053983308375,
+      "kd": 1.0061416166145354,
+      "total": 1.7137470172047615,
+      "examples_per_second": 9.05448876392129,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 7251,
+      "examples": 116014,
+      "ce": 0.682776834435761,
+      "kd": 0.9566595950387419,
+      "total": 1.6394364297837019,
+      "examples_per_second": 9.090536638256289,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 7501,
+      "examples": 120014,
+      "ce": 0.6715180658176542,
+      "kd": 0.9522728853598237,
+      "total": 1.6237909490168094,
+      "examples_per_second": 9.124740915850792,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 7752,
+      "examples": 124016,
+      "ce": 0.6923114669534353,
+      "kd": 0.955336624397324,
+      "total": 1.6476480915591671,
+      "examples_per_second": 9.02095165585033,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 8002,
+      "examples": 128016,
+      "ce": 0.6981112348362803,
+      "kd": 0.9521366938762367,
+      "total": 1.6502479306459428,
+      "examples_per_second": 9.054861780561119,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 8252,
+      "examples": 132016,
+      "ce": 0.6600590676739811,
+      "kd": 0.889226190019399,
+      "total": 1.5492852566838264,
+      "examples_per_second": 9.08670550509388,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 8502,
+      "examples": 136016,
+      "ce": 0.673175482429564,
+      "kd": 0.9207286803200841,
+      "total": 1.5939041613489389,
+      "examples_per_second": 9.116589017951314,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 8752,
+      "examples": 140018,
+      "ce": 0.6714390656063249,
+      "kd": 0.8899780436364058,
+      "total": 1.561417107696419,
+      "examples_per_second": 9.024912343324171,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 9002,
+      "examples": 144018,
+      "ce": 0.671297080360353,
+      "kd": 0.8968370058462024,
+      "total": 1.5681340845152736,
+      "examples_per_second": 9.05443015117434,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 9252,
+      "examples": 148018,
+      "ce": 0.6494282889589668,
+      "kd": 0.849476765025407,
+      "total": 1.4989050535187125,
+      "examples_per_second": 9.08259455729177,
+      "peak_vram_gb": 17.967492096
+    },
+    {
+      "step": 9502,
+      "examples": 152018,
+      "ce": 0.6673999350816011,
+      "kd": 0.8808345768675208,
+      "total": 1.5482345133721829,
+      "examples_per_second": 9.109263419857339,
+      "peak_vram_gb": 17.967492096
+    }
+  ],
+  "val_history": [
+    {
+      "epoch": 0,
+      "val_macro": 0.48738602702799144
+    },
+    {
+      "epoch": 1,
+      "val_macro": 0.5118782172166808
+    },
+    {
+      "epoch": 2,
+      "val_macro": 0.5267045610978289
+    },
+    {
+      "epoch": 3,
+      "val_macro": 0.5356230622723267
+    },
+    {
+      "epoch": 4,
+      "val_macro": 0.5373505249032126
+    },
+    {
+      "epoch": 5,
+      "val_macro": 0.5419057734452789
+    },
+    {
+      "epoch": 6,
+      "val_macro": 0.5432345426991054
+    },
+    {
+      "epoch": 7,
+      "val_macro": 0.550768090436845
+    },
+    {
+      "epoch": 8,
+      "val_macro": 0.5548424167847203
+    },
+    {
+      "epoch": 9,
+      "val_macro": 0.5414634632313774
+    }
+  ]
+}
